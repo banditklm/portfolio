@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FFF5F5;
+  --bg-elevated: #FFFFFF;
+  --bg-card: #FFFBFB;
+  --bg-tint: #F7D6D0;
+  --text-primary: #4A4A4A;
+  --text-secondary: #6E6265;
+  --border: rgba(74, 74, 74, 0.14);
+  --accent: #E2B4BD;
+  --accent-strong: #9B5E6B;
+  --accent-soft: rgba(247, 214, 208, 0.55);
+  --btn-bg: #4A4A4A;
+  --btn-text: #FFF5F5;
+  --btn-hover: #363636;
+  --pill-active-bg: #E2B4BD;
+  --pill-active-text: #2F2427;
+}
+
+html.dark-theme {
+  --bg: #231E20;
+  --bg-elevated: #2D2629;
+  --bg-card: #332B2F;
+  --bg-tint: #47393E;
+  --text-primary: #FFF5F5;
+  --text-secondary: #D8C5C9;
+  --border: rgba(247, 214, 208, 0.16);
+  --accent: #E2B4BD;
+  --accent-strong: #F7D6D0;
+  --accent-soft: rgba(226, 180, 189, 0.18);
+  --btn-bg: #E2B4BD;
+  --btn-text: #2A2124;
+  --btn-hover: #F7D6D0;
+  --pill-active-bg: #E2B4BD;
+  --pill-active-text: #2A2124;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-inter), Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.theme-surface {
+  background-color: var(--bg-elevated);
+  border-color: var(--border);
+}
+
+.theme-card {
+  background-color: var(--bg-card);
+  border-color: var(--border);
+}
+
+.theme-tint {
+  background-color: var(--bg-tint);
+}
+
+.theme-muted {
+  color: var(--text-secondary);
+}
+
+.theme-border {
+  border-color: var(--border);
+}
+
+.accent-text {
+  color: var(--accent-strong);
+}
+
+.accent-badge {
+  background-color: var(--accent-soft);
+  color: var(--text-primary);
+  border-color: rgba(226, 180, 189, 0.65);
+}
+
+.primary-btn {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+}
+
+.primary-btn:hover {
+  background-color: var(--btn-hover);
+}
+
+.nav-link:hover {
+  color: var(--accent-strong);
+}
+
+.pill-active {
+  background-color: var(--pill-active-bg);
+  color: var(--pill-active-text);
+  border-color: var(--pill-active-bg);
+}
+
+.blush-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(226, 180, 189, 0.42) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+html.dark-theme .blush-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(247, 214, 208, 0.14) 1px, transparent 0);
+}
+
+.portrait-frame {
+  background: linear-gradient(145deg, #F7D6D0 0%, #E2B4BD 55%, #FFF5F5 100%);
+}
+
+html.dark-theme .portrait-frame {
+  background: linear-gradient(145deg, #4F3A40 0%, #3A2C31 55%, #2D2629 100%);
+}
+
+.raycast-art {
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(247, 214, 208, 0.35) 0px,
+      rgba(247, 214, 208, 0.35) 2px,
+      transparent 2px,
+      transparent 22px
+    ),
+    linear-gradient(180deg, #4A4A4A 0%, #635358 48%, #362E31 52%, #4A3D41 100%);
+}
+
+.docker-art {
+  background:
+    linear-gradient(135deg, rgba(226, 180, 189, 0.42) 0%, rgba(74, 74, 74, 0.88) 60%, rgba(247, 214, 208, 0.38) 100%),
+    #4A4A4A;
+}
+
+.badgehub-art {
+  background:
+    radial-gradient(circle at 20% 30%, rgba(247, 214, 208, 0.85), transparent 55%),
+    radial-gradient(circle at 80% 70%, rgba(226, 180, 189, 0.78), transparent 55%),
+    #52464A;
+}
+
+.modal-overlay {
+  background-color: rgba(45, 38, 41, 0.65);
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(226, 180, 189, 0.55);
+  border-color: #E2B4BD;
+}
