@@ -1,38 +1,50 @@
-# Kaltoum Elmounjid — Portfolio (Next.js)
+# Kaltoum Elmounjid — Portfolio
 
-Converted from the static HTML portfolio (`source.html`) to a modular **Next.js 14 (App Router) + TypeScript + Tailwind CSS + Lucide React** project.
+A personal portfolio built with Next.js, TypeScript, and Tailwind CSS. It presents selected projects, technical skills, education, and interests in a responsive interface with light and dark themes.
+
+## Features
+
+- Filterable project cards with detailed case-study modals.
+- Categorized technical stack, education, and craft sections.
+- Responsive layout, persistent theme preference, and subtle interactions.
+- Contact form that opens a prefilled email draft in the visitor's email app. The visitor must send the draft to deliver the message.
+
+## Tech Stack
+
+- Next.js 14 (App Router)
+- React 18 and TypeScript
+- Tailwind CSS
+- Lucide React
 
 ## Getting Started
+
+Requirements: Node.js 18.17 or later and npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+Visit [http://localhost:3000](http://localhost:3000).
 
-## Build & Deploy
+## Available Commands
 
-```bash
-npm run build
-npm run start
-```
-
-This repository includes `vercel.json` configured for Next.js on Vercel (no rewrite to `source.html` needed).
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
+| `npx tsc --noEmit` | Check TypeScript types |
 
 ## Project Structure
 
-- `src/app/layout.tsx` — Root metadata, `Inter` font via `next/font/google`, and zero-FOUC theme initialization script.
-- `src/app/globals.css` — Light/dark CSS custom properties and custom utility classes (`.blush-grid`, `.portrait-frame`, `.docker-art`, `.raycast-art`, `.badgehub-art`, etc.).
-- `src/app/page.tsx` — Home route entry point.
-- `src/data/portfolio.ts` — Typed project catalog, stack matrix, education entries, palette swatches, and craft cards.
-- `src/components/` — Modular React components (`PortfolioClient`, `Navbar`, `Hero`, `ProjectsSection`, `ProjectModal`, `StackSection`, `JourneySection`, `AboutSection`, `ContactSection`, `Footer`, `Toast`).
-- `public/images/` — Extracted images (`portrait.jpg`, `resto-inventory.jpg`, `agentic-ai.jpg`).
-
-## Missing Source Asset
-
-The `ft_transcendence` entry originally referenced `./socialStitch.png`, which was not included in the uploaded files. The component renders a styled fallback artwork card automatically when missing. To display the real image, place your file at:
-
 ```text
-public/images/socialStitch.png
+src/
+  app/          App Router pages, layout, and global styles
+  components/   Portfolio sections and reusable UI
+  data/         Typed portfolio content
+public/
+  images/       Images used by the portfolio
 ```
+
+Update project, stack, education, and craft content in `src/data/portfolio.ts`. Place images in `public/images/` and reference them from the data file with a path such as `/images/project.jpg`. Projects without an image use the built-in artwork fallback.
