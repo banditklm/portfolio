@@ -109,7 +109,7 @@ export const PROJECTS: Project[] = [
       "PostgreSQL",
       "OAuth 2.0 / 2FA",
     ],
-    image: "/images/socialStitch.png",
+    image: "",
     artClass: "badgehub-art",
     artIcon: "globe",
     artTag: "NEXT.JS · NESTJS · 2FA",
