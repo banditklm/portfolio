@@ -43,7 +43,7 @@ export default function Hero() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-sm border theme-border theme-surface hover:opacity-90 transition cursor-pointer"
             >
-              <AtSign className="w-4 h-4 accent-text" />
+              <Github className="w-3.5 h-3.5" aria-hidden="true" />
               <span>banditklm</span>
             </a>
           </div>
