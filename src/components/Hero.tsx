@@ -1,12 +1,8 @@
 "use client";
 
-import { ArrowDownRight, AtSign, Terminal } from "lucide-react";
+import { ArrowDownRight, AtSign } from "lucide-react";
 
-interface HeroProps {
-  onCopy: (text: string) => void;
-}
-
-export default function Hero({ onCopy }: HeroProps) {
+export default function Hero() {
   return (
     <section className="max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-16 sm:pt-16 sm:pb-24">
       <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
@@ -41,14 +37,15 @@ export default function Hero({ onCopy }: HeroProps) {
               <span>Explore Work</span>
               <ArrowDownRight className="w-4 h-4" />
             </a>
-            <button
-              type="button"
-              onClick={() => onCopy("banditklm")}
+            <a
+              href="https://github.com/banditklm"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-medium text-sm border theme-border theme-surface hover:opacity-90 transition cursor-pointer"
             >
               <AtSign className="w-4 h-4 accent-text" />
               <span>banditklm</span>
-            </button>
+            </a>
           </div>
         </div>
 

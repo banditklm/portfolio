@@ -84,7 +84,7 @@ export default function PortfolioClient() {
     <>
       <Navbar isDark={isDark} onToggleTheme={handleToggleTheme} />
       <main id="top" className="relative blush-grid">
-        <Hero onCopy={handleCopy} />
+        <Hero />
         <ProjectsSection onSelectProject={setSelectedProject} />
         <StackSection />
         <JourneySection />
