@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDownRight, AtSign } from "lucide-react";
+import { ArrowDownRight, AtSign, Github } from "lucide-react";
 
 export default function Hero() {
   return (
